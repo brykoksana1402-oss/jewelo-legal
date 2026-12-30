@@ -18,8 +18,17 @@ Finish the piece without mistakes. You can play any finished piece again.
 **A video does not start.**
 Check your internet connection and try again a little later. Sometimes there is no video available.
 
+**How do I remove the ads?**
+Open Settings and tap "Remove ads". It is a single payment. The banners and the ads between levels go away. Videos for a reward stay, and you choose when to watch them.
+
+**I have paid, but the ads are back.**
+Open Settings, tap "Remove ads", then "Restore purchase". Use the same Apple Account that you paid with.
+
+**How do I get the daily gift?**
+Tap the gift at the top of the shop, once a day. Come back every day for bigger gifts.
+
 **How do I start from the beginning?**
-Open Settings and tap "Reset progress". This cannot be undone.
+Open Settings and tap "Reset progress". This cannot be undone. If you removed the ads, they stay removed.
 
 **I changed my phone, or deleted the game. Where is my progress?**
 Progress is saved only on your phone. If you delete the game, we cannot bring it back.

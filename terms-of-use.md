@@ -1,6 +1,6 @@
 # Terms of Use
 
-Jewelo. Last updated: December 29, 2026
+Jewelo. Last updated: December 30, 2026
 
 These terms are an agreement between you and the developer of Jewelo, named on the game's App Store page ("we"). By playing the game you accept them. If you do not agree, please do not use the game.
 
@@ -27,9 +27,15 @@ Your progress is saved only on your phone. If you delete the game or lose the ph
 
 ## Ads
 
-The game is free and shows ads: small banners in the shop and at the bottom of the levels, and videos you can choose to watch for a reward. A reward is given when the video has been watched to the end that it requires. Sometimes no video is available. Other companies make the ads and are responsible for what is in them and for their websites.
+The game is free and shows ads: small banners in the shop and at the bottom of the levels, ads that fill the screen now and then between two levels, and videos you can choose to watch for a reward. A reward is given when the video has been watched to the end that it requires. Sometimes no video is available. Other companies make the ads and are responsible for what is in them and for their websites.
 
 Our Privacy Policy explains what data the ads use. You can find it in the game's settings.
+
+## Remove ads
+
+You can buy "Remove ads" inside the game. It is a single payment, not a subscription. It takes away the banners and the ads between levels for as long as the game is offered. Videos that you choose to watch for a reward stay. The price is shown before you buy, and Apple charges your Apple Account.
+
+If you change your phone or delete the game, open "Remove ads" in the game's settings and tap "Restore purchase", using the same Apple Account. Apple handles refunds: you can ask for one at https://reportaproblem.apple.com. After a refund the ads come back.
 
 ## What belongs to us
 

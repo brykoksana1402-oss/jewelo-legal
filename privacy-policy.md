@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Jewelo. Last updated: December 29, 2026
+Jewelo. Last updated: December 30, 2026
 
 Jewelo is a free game about making jewelry. This page says what happens to your data when you play. In this policy, "we" means the developer of Jewelo, named on the game's App Store page.
 
@@ -16,9 +16,10 @@ Your progress, coins, lives and settings are saved only on your device. We canno
 
 ## Ads
 
-Ads keep the game free. There are two kinds:
+Ads keep the game free. There are three kinds:
 
 - a small banner at the bottom of the shop and of the levels
+- ads that fill the screen, now and then between two levels
 - videos that you can choose to watch for a hint, more time, lives or coins
 
 Both come from Google AdMob. To show and measure ads and to prevent fraud, Google may collect:
@@ -29,6 +30,10 @@ Both come from Google AdMob. To show and measure ads and to prevent fraud, Googl
 - crash and performance information about its ad software
 
 Google and its advertising partners use this data under their own policies. Read more at https://policies.google.com/technologies/partner-sites and https://policies.google.com/privacy
+
+## Purchases
+
+You can buy "Remove ads" once. It takes away the banners and the ads between levels. Apple handles the payment: we never see your name, card or address. The game only learns from Apple whether the purchase is valid, and remembers this on your phone. Videos that you choose to watch for a reward stay, and so does the data they use.
 
 ## Your choices
 
